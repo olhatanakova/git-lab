@@ -4,7 +4,7 @@
 #include <stdlib.h>
 
 #define MAX_LEN 100 
-
+//bsheahtkuoip;9ijtgt3qwd
 int main()
 {
     char S[MAX_LEN];
